@@ -8,6 +8,8 @@ target: 'ui/menu$clerical-work-menu-additional-items'
 
 order: 20
 
+workspace: clerical-work-workspace
+
 type: json
 config:
   operations:
